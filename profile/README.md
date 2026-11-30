@@ -2,57 +2,45 @@
   <img src="/assets/clix-github-banner.png" alt="Clix" width="100%" />
 </p>
 
-<h1 align="center">Clix</h1>
+<h1 align="center">Clix has shut down</h1>
 <p align="center">
-  SDKs and APIs to send, test, and automate mobile push — built for developers.
+  We shut down all Clix servers and services on November 30, 2026.<br />
+  If you need push notifications or CRM marketing, please use <a href="https://notifly.tech/en">Notifly</a>.
 </p>
 
 <p align="center">
-  <a href="https://clix.so/">Website</a> •
-  <a href="https://docs.clix.so/">Docs</a> •
-  <a href="https://blog.clix.so/">Blog</a> •
+  <a href="https://notifly.tech/en">Notifly</a> •
+  <a href="https://docs.notifly.tech/en">Notifly Docs</a> •
+  <a href="https://notifly.tech/en/contact-sales">Contact Notifly</a> •
   <a href="https://youtube.com/@clix-so">YouTube</a> •
   <a href="https://x.com/clix_so">X</a> •
-  <a href="https://www.linkedin.com/company/clix-so/">LinkedIn</a> •
-  <a href="https://clix.so/terms">Terms</a>
+  <a href="https://www.linkedin.com/company/clix-so/">LinkedIn</a>
 </p>
 
 ---
 
-## What is Clix?
-Clix helps mobile teams ship reliable push notifications with less work.  
-You get simple SDKs, real-time logs, and tools to debug and automate delivery.
+## Thank you
 
-- Fast setup with platform SDKs
-- Real-time visibility into send → delivery → open
-- Targeting, scheduling, and retries
+We started Clix to help small mobile app teams reach their users more easily. Along the way we got to build and run it alongside customers who inspired us, and your feedback and trust shaped the product. We're grateful for that.
 
-## SDKs
-Pick your platform to get started.
+In the end we couldn't make Clix financially sustainable. Running the service takes significant resources, and after changes on our team we can no longer keep it going.
 
-- **iOS** — https://github.com/clix-so/clix-ios-sdk  
-- **Android** — https://github.com/clix-so/clix-android-sdk  
-- **React Native** — https://github.com/clix-so/clix-react-native-sdk  
-- **Flutter** — https://github.com/clix-so/clix-flutter-sdk  
+## Please use Notifly
 
-> Installation and usage live in each repo’s README. See the docs for end-to-end setup.
+Push notifications are still an important way to stay in touch with your users, so we'd like to point you to [Notifly](https://notifly.tech/en). It is an enterprise-grade, integrated CRM marketing service run by the team that originally built Clix.
 
-## Docs
-- **Quickstart & Guides:** https://docs.clix.so/  
-- **Troubleshooting push:** common causes, how to verify device tokens, and delivery checks  
-- **API reference & examples:** sending, targeting, scheduling
+Notifly sends mobile and web push, in-app and web pop-ups, email, SMS, and webhooks from one place. You target users by their attributes and behavior, and build journeys that branch on what each user does. You can A/B test campaigns, follow their metrics day by day, and download the raw data. It also connects to Mixpanel and Amplitude. So far it has sent more than 2.4 billion messages for over 140 services, more than 6 million a day on average.
 
-## Support
-- Open an issue in the relevant SDK repo with clear steps and logs.
-- For account or console questions, check the docs first: https://docs.clix.so/
+Notifly has SDKs for iOS, Android, React Native, and Flutter, the same platforms Clix supported, and for the web. The [Notifly docs](https://docs.notifly.tech/en) cover setup.
 
-## Contributing
-Issues and pull requests are welcome.  
-Please keep changes small and well-scoped, and include tests where it makes sense.
+If you were a Clix customer, we can offer you one year of Notifly's Standard plan free of charge when you migrate. [Contact the Notifly team](https://notifly.tech/en/contact-sales) and tell them you're coming from Clix.
 
-## Security
-If you find a security issue, please open a minimal, private report via the issue template or contact us through the website.
+## If your app still includes a Clix SDK
+
+The shutdown doesn't break your app. The SDK's calls still succeed, but nothing happens: no push notifications are sent, and no events or user data are stored. You can remove the SDK, or replace it with Notifly's, in your next release.
+
+Requests to the server-side API, such as sending a message, now return `410 Gone`.
 
 ---
 
-<p align="center">Made by the Clix team. Build. Ship. Notify.</p>
+<p align="center">With gratitude,<br />The Clix team</p>
